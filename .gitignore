@@ -1,0 +1,4 @@
+myenv
+.ipynb_checkpoints
+sentiment_analysis.ipynb
+__pycache__/
